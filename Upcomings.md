@@ -19,7 +19,7 @@ Electron version of macOS build will be available very soon. Do check out the or
 
 Dark Theme & UI Improvements
 ----
-There are lot of small changes have been done with Swiftness with dark-theme, checklist tracking, etc  These will be rolled within a month.
+There are lot of small changes have been done with Swiftness including dark-theme, checklist tracking, etc  These will be rolled within a month.
 
 ![Dark Theme](https://image.ibb.co/bMJdOV/dark-theme.jpg)
  
